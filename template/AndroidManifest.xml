@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Template proyek kosong. Salin folder ini untuk memulai proyek baru. -->
+<!-- minSdk dan targetSdk ditulis di <uses-sdk> di bawah; aapt2 membaca -->
+<!-- nilai ini saat link, jadi ubah di sini bila target SDK berubah. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.template">
+
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
+
+    <application
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.Material.Light">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

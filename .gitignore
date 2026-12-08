@@ -1,0 +1,11 @@
+# Hasil build dan keystore — jangan pernah di-commit ke repo.
+*.apk
+keystore/
+*.keystore
+
+# Folder kerja sementara yang dibuat skrip build.
+classes/
+dexout/
+out/
+gen/
+test-classes/

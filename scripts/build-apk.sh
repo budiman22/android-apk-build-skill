@@ -63,11 +63,14 @@ else
 fi
 
 # 1. Compile resource.
+# Bila folder res/ tidak ada, aapt2 compile dilewati dan APK dibangun tanpa
+# resource. Itu disengaja (proyek boleh tanpa resource), bukan error senyap:
+# skrip memberi tahu lewat pesan di bawah supaya tidak membingungkan.
 COMPILED="$BUILD_DIR/compiled.zip"
 if [ -d "$PROJ/res" ]; then
   aapt2 compile --dir "$PROJ/res" -o "$COMPILED"
 else
-  aapt2 compile --dir "$PROJ/res" -o "$COMPILED" 2>/dev/null || true
+  echo "PERINGATAN: folder res/ tidak ada di $PROJ — build lanjut tanpa resource (layout/values tidak ikut dibundel)."
 fi
 
 # 2. Link menjadi APK unsigned. Hasilkan juga R.java untuk kode yang memakai R.*.
