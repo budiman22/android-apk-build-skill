@@ -1,0 +1,5 @@
+name: "android-apk-build"
+title: "Build Android APK (manual, tanpa Gradle)"
+description: "Bangun APK Android dari source Java dan resource XML dengan aapt2, javac, d8, zipalign dan apksigner tanpa Gradle, memakai JDK dan SDK permanen di home."
+category: "Work and knowledge"
+include_in_prompt: false
