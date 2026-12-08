@@ -1,3 +1,8 @@
+---
+name: android-apk-build
+description: Bangun APK Android dari source Java dan resource XML dengan aapt2, javac, d8, zipalign dan apksigner tanpa Gradle, memakai JDK dan SDK permanen di home.
+---
+
 # Build Android APK (manual, tanpa Gradle)
 
 ## Alat permanen dan kenapa harus di home
